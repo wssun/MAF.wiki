@@ -1,1 +1,1 @@
-Welcome to the MAF wiki!
+Welcome to the MAF wiki!This is an enhanced platform to detect test code plagiarism.
